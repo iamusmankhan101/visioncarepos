@@ -15,7 +15,7 @@ class CreateVouchersTable extends Migration
     {
         Schema::create('vouchers', function (Blueprint $table) {
             $table->id();
-            $table->unsignedBigInteger('business_id');
+            $table->unsignedInteger('business_id');
             $table->string('code')->unique();
             $table->string('name');
             $table->enum('discount_type', ['percentage', 'fixed'])->default('percentage');
